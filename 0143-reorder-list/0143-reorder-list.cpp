@@ -9,35 +9,28 @@
  * };
  */
 class Solution {
+private:
+    ListNode* reverse(ListNode* head, ListNode* tail) {
+        if (!head)
+            return tail;
+        ListNode* next = head->next;
+        head->next = tail;
+        return reverse(next, head);
+    }
+
 public:
     void reorderList(ListNode* head) {
-        ListNode *fs = head->next, *sl = head, *tail = nullptr;
+        ListNode *sl = head, *fs = head, *tmp = new ListNode();
         while (fs && fs->next)
             sl = sl->next, fs = fs->next->next;
-
-        ListNode* tmp = sl->next;
-        sl->next = nullptr;
-        sl = tmp;
-        while (sl) {
-            ListNode* nextSl = sl->next;
-            sl->next = tail;
-            tail = sl;
-            sl = nextSl;
-        }
-        ListNode *node = new ListNode(), *h1 = head, *h2 = tail;
-
-        while (h1 && h2) {
-            ListNode *nextH1 = h1->next, *nextH2 = h2->next;
-            h1->next = nullptr, h2->next = nullptr;
-            node->next = h1, node = node->next;
-            node->next = h2, node = node->next;
-            h1 = nextH1;
-            h2 = nextH2;
-        }
-        if (h1)
-            node->next = h1;
-
-        if (h2)
-            node->next = h2;
+        fs = sl->next, sl->next = nullptr;
+        sl = head, fs = reverse(fs, nullptr);
+        while (sl && fs)
+            tmp->next = sl, sl = sl->next, tmp = tmp->next, tmp->next = fs,
+            fs = fs->next, tmp = tmp->next;
+        while (sl)
+            tmp->next = sl, sl = sl->next, tmp = tmp->next;
+        while (fs)
+            tmp->next = fs, fs = fs->next, tmp = tmp->next;
     }
 };
