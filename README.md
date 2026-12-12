@@ -158,6 +158,7 @@ A repository which I store my LeetCode AC submissions.
 | [0146-lru-cache](https://github.com/vutiendat3601/leetcode/tree/main/0146-lru-cache/) | Medium |
 | [0217-contains-duplicate](https://github.com/vutiendat3601/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/vutiendat3601/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0299-bulls-and-cows](https://github.com/vutiendat3601/leetcode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0740-delete-and-earn](https://github.com/vutiendat3601/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [2784-check-if-array-is-good](https://github.com/vutiendat3601/leetcode/tree/main/2784-check-if-array-is-good/) | Easy |
@@ -196,6 +197,7 @@ A repository which I store my LeetCode AC submissions.
 | [0179-largest-number](https://github.com/vutiendat3601/leetcode/tree/main/0179-largest-number/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/vutiendat3601/leetcode/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0242-valid-anagram](https://github.com/vutiendat3601/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0299-bulls-and-cows](https://github.com/vutiendat3601/leetcode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0394-decode-string](https://github.com/vutiendat3601/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0474-ones-and-zeroes](https://github.com/vutiendat3601/leetcode/tree/main/0474-ones-and-zeroes/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vutiendat3601/leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -540,6 +542,7 @@ A repository which I store my LeetCode AC submissions.
 ## Counting Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0299-bulls-and-cows](https://github.com/vutiendat3601/leetcode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vutiendat3601/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 ## Manacher
