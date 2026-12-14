@@ -76,6 +76,7 @@ A repository which I store my LeetCode AC submissions.
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0877-stone-game](https://github.com/vutiendat3601/leetcode/tree/main/0877-stone-game/) | Medium |
 | [0983-minimum-cost-for-tickets](https://github.com/vutiendat3601/leetcode/tree/main/0983-minimum-cost-for-tickets/) | Medium |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/vutiendat3601/leetcode/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1035-uncrossed-lines](https://github.com/vutiendat3601/leetcode/tree/main/1035-uncrossed-lines/) | Medium |
 | [1052-grumpy-bookstore-owner](https://github.com/vutiendat3601/leetcode/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1105-filling-bookcase-shelves](https://github.com/vutiendat3601/leetcode/tree/main/1105-filling-bookcase-shelves/) | Medium |
@@ -310,6 +311,7 @@ A repository which I store my LeetCode AC submissions.
 | [0055-jump-game](https://github.com/vutiendat3601/leetcode/tree/main/0055-jump-game/) | Medium |
 | [0179-largest-number](https://github.com/vutiendat3601/leetcode/tree/main/0179-largest-number/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vutiendat3601/leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/vutiendat3601/leetcode/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vutiendat3601/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vutiendat3601/leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 ## Trie
