@@ -208,6 +208,7 @@ A repository which I store my LeetCode AC submissions.
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vutiendat3601/leetcode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1544-make-the-string-great](https://github.com/vutiendat3601/leetcode/tree/main/1544-make-the-string-great/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/vutiendat3601/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/vutiendat3601/leetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vutiendat3601/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
@@ -409,6 +410,7 @@ A repository which I store my LeetCode AC submissions.
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vutiendat3601/leetcode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1544-make-the-string-great](https://github.com/vutiendat3601/leetcode/tree/main/1544-make-the-string-great/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2751-robot-collisions](https://github.com/vutiendat3601/leetcode/tree/main/2751-robot-collisions/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -461,6 +463,7 @@ A repository which I store my LeetCode AC submissions.
 | [0067-add-binary](https://github.com/vutiendat3601/leetcode/tree/main/0067-add-binary/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/vutiendat3601/leetcode/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2553-separate-the-digits-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2751-robot-collisions](https://github.com/vutiendat3601/leetcode/tree/main/2751-robot-collisions/) | Hard |
 ## Combinatorics
