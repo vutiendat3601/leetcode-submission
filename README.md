@@ -206,6 +206,7 @@ A repository which I store my LeetCode AC submissions.
 | [0474-ones-and-zeroes](https://github.com/vutiendat3601/leetcode/tree/main/0474-ones-and-zeroes/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vutiendat3601/leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vutiendat3601/leetcode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
+| [1544-make-the-string-great](https://github.com/vutiendat3601/leetcode/tree/main/1544-make-the-string-great/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/vutiendat3601/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/vutiendat3601/leetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
@@ -407,6 +408,7 @@ A repository which I store my LeetCode AC submissions.
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vutiendat3601/leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vutiendat3601/leetcode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [1544-make-the-string-great](https://github.com/vutiendat3601/leetcode/tree/main/1544-make-the-string-great/) | Easy |
 | [2751-robot-collisions](https://github.com/vutiendat3601/leetcode/tree/main/2751-robot-collisions/) | Hard |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
