@@ -5,22 +5,21 @@ public:
         stack<char> st;
         for (int i = 0; i < n; i++) {
             char c = num[i];
-            while (st.size() && st.size() + n - i > len && st.top() > c)
+            while (st.size() && st.size() + n - i > len && c < st.top())
                 st.pop();
             if (st.size() < len)
                 st.push(c);
         }
-        string tmp;
-        tmp.resize(st.size());
-        int z = 0;
+
+        string ans;
+        ans.resize(st.size());
+        int z = st.size() - 1;
         while (st.size())
-            tmp[z++] = st.top(), st.pop();
-        reverse(tmp.begin(), tmp.end());
+            ans[z--] = st.top(), st.pop();
         z = 0;
-        while (z < tmp.size() && tmp[z] == '0')
+        while (z < ans.size() && ans[z] == '0')
             z++;
-        if (z >= tmp.size())
-            return "0";
-        return tmp.substr(z);
+        ans = ans.substr(z);
+        return ans == "" ? "0" : ans;
     }
 };
