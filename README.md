@@ -417,6 +417,7 @@ A repository which I store my LeetCode AC submissions.
 | [0155-min-stack](https://github.com/vutiendat3601/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0227-basic-calculator-ii](https://github.com/vutiendat3601/leetcode/tree/main/0227-basic-calculator-ii/) | Medium |
+| [0341-flatten-nested-list-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0394-decode-string](https://github.com/vutiendat3601/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0402-remove-k-digits](https://github.com/vutiendat3601/leetcode/tree/main/0402-remove-k-digits/) | Medium |
 | [0739-daily-temperatures](https://github.com/vutiendat3601/leetcode/tree/main/0739-daily-temperatures/) | Medium |
@@ -526,6 +527,7 @@ A repository which I store my LeetCode AC submissions.
 | [0144-binary-tree-preorder-traversal](https://github.com/vutiendat3601/leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/vutiendat3601/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0173-binary-search-tree-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0341-flatten-nested-list-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0450-delete-node-in-a-bst](https://github.com/vutiendat3601/leetcode/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/vutiendat3601/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Depth-First Search
@@ -539,6 +541,7 @@ A repository which I store my LeetCode AC submissions.
 | [0144-binary-tree-preorder-traversal](https://github.com/vutiendat3601/leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/vutiendat3601/leetcode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0211-design-add-and-search-words-data-structure](https://github.com/vutiendat3601/leetcode/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
+| [0341-flatten-nested-list-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/vutiendat3601/leetcode/tree/main/0543-diameter-of-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -565,6 +568,7 @@ A repository which I store my LeetCode AC submissions.
 | [0155-min-stack](https://github.com/vutiendat3601/leetcode/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/vutiendat3601/leetcode/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
+| [0341-flatten-nested-list-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [0901-online-stock-span](https://github.com/vutiendat3601/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Doubly-Linked List
@@ -652,6 +656,7 @@ A repository which I store my LeetCode AC submissions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0341-flatten-nested-list-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -691,4 +696,8 @@ A repository which I store my LeetCode AC submissions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0341-flatten-nested-list-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 <!---LeetCode Topics End-->
