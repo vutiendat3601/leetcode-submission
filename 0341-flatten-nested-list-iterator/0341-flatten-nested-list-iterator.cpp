@@ -20,28 +20,30 @@
 
 class NestedIterator {
 private:
-    vector<int> vals;
-    int i = 0, n = 0;
+    vector<int> st;
 
-public:
-    NestedIterator(vector<NestedInteger>& nestedList) {
-        for (auto& elem : nestedList)
-            traversal(elem);
-        n = vals.size();
-    }
-
-    void traversal(NestedInteger& nestedInteger) {
-        if (nestedInteger.isInteger())
-            vals.push_back(nestedInteger.getInteger());
-        else {
-            for (auto& elem : nestedInteger.getList())
-                traversal(elem);
+    void dfs(vector<NestedInteger>& intNums) {
+        for (auto&& intNum : intNums) {
+            if (intNum.isInteger())
+                st.push_back(intNum.getInteger());
+            else
+                dfs(intNum.getList());
         }
     }
 
-    int next() { return vals[i++]; }
+public:
+    NestedIterator(vector<NestedInteger>& nestedList) {
+        dfs(nestedList);
+        reverse(st.begin(), st.end());
+    }
 
-    bool hasNext() { return i < n; }
+    int next() {
+        int val = st.back();
+        st.pop_back();
+        return val;
+    }
+
+    bool hasNext() { return st.size(); }
 };
 
 /**
