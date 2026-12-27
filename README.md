@@ -66,6 +66,7 @@ A repository which I store my LeetCode AC submissions.
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0377-combination-sum-iv](https://github.com/vutiendat3601/leetcode/tree/main/0377-combination-sum-iv/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/vutiendat3601/leetcode/tree/main/0416-partition-equal-subset-sum/) | Medium |
+| [0456-132-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0456-132-pattern/) | Medium |
 | [0474-ones-and-zeroes](https://github.com/vutiendat3601/leetcode/tree/main/0474-ones-and-zeroes/) | Medium |
 | [0494-target-sum](https://github.com/vutiendat3601/leetcode/tree/main/0494-target-sum/) | Medium |
 | [0518-coin-change-ii](https://github.com/vutiendat3601/leetcode/tree/main/0518-coin-change-ii/) | Medium |
@@ -257,6 +258,7 @@ A repository which I store my LeetCode AC submissions.
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/vutiendat3601/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vutiendat3601/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/vutiendat3601/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0456-132-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0456-132-pattern/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vutiendat3601/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -420,6 +422,7 @@ A repository which I store my LeetCode AC submissions.
 | [0341-flatten-nested-list-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0394-decode-string](https://github.com/vutiendat3601/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0402-remove-k-digits](https://github.com/vutiendat3601/leetcode/tree/main/0402-remove-k-digits/) | Medium |
+| [0456-132-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0456-132-pattern/) | Medium |
 | [0739-daily-temperatures](https://github.com/vutiendat3601/leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0856-score-of-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/0856-score-of-parentheses/) | Medium |
@@ -475,6 +478,7 @@ A repository which I store my LeetCode AC submissions.
 | [0042-trapping-rain-water](https://github.com/vutiendat3601/leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/vutiendat3601/leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0402-remove-k-digits](https://github.com/vutiendat3601/leetcode/tree/main/0402-remove-k-digits/) | Medium |
+| [0456-132-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0456-132-pattern/) | Medium |
 | [0739-daily-temperatures](https://github.com/vutiendat3601/leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0901-online-stock-span](https://github.com/vutiendat3601/leetcode/tree/main/0901-online-stock-span/) | Medium |
@@ -695,6 +699,7 @@ A repository which I store my LeetCode AC submissions.
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0456-132-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0456-132-pattern/) | Medium |
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
 ## Queue
 | Problem Name | Difficulty |
