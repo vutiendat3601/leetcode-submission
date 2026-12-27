@@ -222,6 +222,7 @@ A repository which I store my LeetCode AC submissions.
 | [3121-count-the-number-of-special-characters-ii](https://github.com/vutiendat3601/leetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3174-clear-digits](https://github.com/vutiendat3601/leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vutiendat3601/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
+| [3894-traffic-signal-color](https://github.com/vutiendat3601/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -320,6 +321,7 @@ A repository which I store my LeetCode AC submissions.
 | [3411-maximum-subarray-with-equal-products](https://github.com/vutiendat3601/leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/vutiendat3601/leetcode/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/vutiendat3601/leetcode/tree/main/3871-count-commas-in-range-ii/) | Medium |
+| [3894-traffic-signal-color](https://github.com/vutiendat3601/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -491,6 +493,7 @@ A repository which I store my LeetCode AC submissions.
 | [2751-robot-collisions](https://github.com/vutiendat3601/leetcode/tree/main/2751-robot-collisions/) | Hard |
 | [3174-clear-digits](https://github.com/vutiendat3601/leetcode/tree/main/3174-clear-digits/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/vutiendat3601/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/vutiendat3601/leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
