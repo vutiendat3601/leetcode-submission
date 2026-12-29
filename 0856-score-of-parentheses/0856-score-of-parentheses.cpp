@@ -8,9 +8,7 @@ public:
                 int point = 0;
                 while (st.size() && st.top() != "(")
                     point += stoi(st.top()), st.pop();
-                st.pop();
-                point = point ? point * 2 : 1;
-                st.push(to_string(point));
+                st.pop(), st.push(to_string(max(point * 2, 1)));
             } else {
                 st.push(string(1, c));
             }
