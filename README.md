@@ -76,6 +76,7 @@ A repository which I store my LeetCode AC submissions.
 | [0740-delete-and-earn](https://github.com/vutiendat3601/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/vutiendat3601/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0877-stone-game](https://github.com/vutiendat3601/leetcode/tree/main/0877-stone-game/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/vutiendat3601/leetcode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0946-validate-stack-sequences](https://github.com/vutiendat3601/leetcode/tree/main/0946-validate-stack-sequences/) | Medium |
@@ -252,6 +253,7 @@ A repository which I store my LeetCode AC submissions.
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vutiendat3601/leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0076-minimum-window-substring](https://github.com/vutiendat3601/leetcode/tree/main/0076-minimum-window-substring/) | Hard |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [1052-grumpy-bookstore-owner](https://github.com/vutiendat3601/leetcode/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/vutiendat3601/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vutiendat3601/leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -269,6 +271,7 @@ A repository which I store my LeetCode AC submissions.
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vutiendat3601/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/vutiendat3601/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0456-132-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0456-132-pattern/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vutiendat3601/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -463,6 +466,7 @@ A repository which I store my LeetCode AC submissions.
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/vutiendat3601/leetcode/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -698,6 +702,7 @@ A repository which I store my LeetCode AC submissions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/vutiendat3601/leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vutiendat3601/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/vutiendat3601/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## DP on Trees
@@ -734,8 +739,13 @@ A repository which I store my LeetCode AC submissions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0341-flatten-nested-list-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/vutiendat3601/leetcode/tree/main/0133-clone-graph/) | Medium |
+## Monotonic Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 <!---LeetCode Topics End-->
