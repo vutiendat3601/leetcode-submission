@@ -104,6 +104,7 @@ A repository which I store my LeetCode AC submissions.
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/vutiendat3601/leetcode/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/vutiendat3601/leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vutiendat3601/leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3676-count-bowl-subarrays](https://github.com/vutiendat3601/leetcode/tree/main/3676-count-bowl-subarrays/) | Medium |
 | [3718-smallest-missing-multiple-of-k](https://github.com/vutiendat3601/leetcode/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/vutiendat3601/leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3861-minimum-capacity-box](https://github.com/vutiendat3601/leetcode/tree/main/3861-minimum-capacity-box/) | Easy |
@@ -454,6 +455,7 @@ A repository which I store my LeetCode AC submissions.
 | [2865-beautiful-towers-i](https://github.com/vutiendat3601/leetcode/tree/main/2865-beautiful-towers-i/) | Medium |
 | [2866-beautiful-towers-ii](https://github.com/vutiendat3601/leetcode/tree/main/2866-beautiful-towers-ii/) | Medium |
 | [3174-clear-digits](https://github.com/vutiendat3601/leetcode/tree/main/3174-clear-digits/) | Easy |
+| [3676-count-bowl-subarrays](https://github.com/vutiendat3601/leetcode/tree/main/3676-count-bowl-subarrays/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -503,6 +505,7 @@ A repository which I store my LeetCode AC submissions.
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2865-beautiful-towers-i](https://github.com/vutiendat3601/leetcode/tree/main/2865-beautiful-towers-i/) | Medium |
 | [2866-beautiful-towers-ii](https://github.com/vutiendat3601/leetcode/tree/main/2866-beautiful-towers-ii/) | Medium |
+| [3676-count-bowl-subarrays](https://github.com/vutiendat3601/leetcode/tree/main/3676-count-bowl-subarrays/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
