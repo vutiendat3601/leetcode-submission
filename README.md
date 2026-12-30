@@ -90,6 +90,7 @@ A repository which I store my LeetCode AC submissions.
 | [1534-count-good-triplets](https://github.com/vutiendat3601/leetcode/tree/main/1534-count-good-triplets/) | Easy |
 | [1626-best-team-with-no-conflicts](https://github.com/vutiendat3601/leetcode/tree/main/1626-best-team-with-no-conflicts/) | Medium |
 | [1861-rotating-the-box](https://github.com/vutiendat3601/leetcode/tree/main/1861-rotating-the-box/) | Medium |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/vutiendat3601/leetcode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vutiendat3601/leetcode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vutiendat3601/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vutiendat3601/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
@@ -449,6 +450,7 @@ A repository which I store my LeetCode AC submissions.
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1544-make-the-string-great](https://github.com/vutiendat3601/leetcode/tree/main/1544-make-the-string-great/) | Easy |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/vutiendat3601/leetcode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2211-count-collisions-on-a-road](https://github.com/vutiendat3601/leetcode/tree/main/2211-count-collisions-on-a-road/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2751-robot-collisions](https://github.com/vutiendat3601/leetcode/tree/main/2751-robot-collisions/) | Hard |
@@ -503,6 +505,7 @@ A repository which I store my LeetCode AC submissions.
 | [0907-sum-of-subarray-minimums](https://github.com/vutiendat3601/leetcode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/vutiendat3601/leetcode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [1944-number-of-visible-people-in-a-queue](https://github.com/vutiendat3601/leetcode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [2865-beautiful-towers-i](https://github.com/vutiendat3601/leetcode/tree/main/2865-beautiful-towers-i/) | Medium |
 | [2866-beautiful-towers-ii](https://github.com/vutiendat3601/leetcode/tree/main/2866-beautiful-towers-ii/) | Medium |
 | [3676-count-bowl-subarrays](https://github.com/vutiendat3601/leetcode/tree/main/3676-count-bowl-subarrays/) | Medium |
