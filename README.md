@@ -98,6 +98,7 @@ A repository which I store my LeetCode AC submissions.
 | [2751-robot-collisions](https://github.com/vutiendat3601/leetcode/tree/main/2751-robot-collisions/) | Hard |
 | [2784-check-if-array-is-good](https://github.com/vutiendat3601/leetcode/tree/main/2784-check-if-array-is-good/) | Easy |
 | [2865-beautiful-towers-i](https://github.com/vutiendat3601/leetcode/tree/main/2865-beautiful-towers-i/) | Medium |
+| [2866-beautiful-towers-ii](https://github.com/vutiendat3601/leetcode/tree/main/2866-beautiful-towers-ii/) | Medium |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/vutiendat3601/leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/vutiendat3601/leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/vutiendat3601/leetcode/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
@@ -451,6 +452,7 @@ A repository which I store my LeetCode AC submissions.
 | [2390-removing-stars-from-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [2751-robot-collisions](https://github.com/vutiendat3601/leetcode/tree/main/2751-robot-collisions/) | Hard |
 | [2865-beautiful-towers-i](https://github.com/vutiendat3601/leetcode/tree/main/2865-beautiful-towers-i/) | Medium |
+| [2866-beautiful-towers-ii](https://github.com/vutiendat3601/leetcode/tree/main/2866-beautiful-towers-ii/) | Medium |
 | [3174-clear-digits](https://github.com/vutiendat3601/leetcode/tree/main/3174-clear-digits/) | Easy |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
@@ -500,6 +502,7 @@ A repository which I store my LeetCode AC submissions.
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/vutiendat3601/leetcode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2865-beautiful-towers-i](https://github.com/vutiendat3601/leetcode/tree/main/2865-beautiful-towers-i/) | Medium |
+| [2866-beautiful-towers-ii](https://github.com/vutiendat3601/leetcode/tree/main/2866-beautiful-towers-ii/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
