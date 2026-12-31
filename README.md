@@ -224,6 +224,7 @@ A repository which I store my LeetCode AC submissions.
 | [1021-remove-outermost-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vutiendat3601/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/vutiendat3601/leetcode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [1106-parsing-a-boolean-expression](https://github.com/vutiendat3601/leetcode/tree/main/1106-parsing-a-boolean-expression/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vutiendat3601/leetcode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1544-make-the-string-great](https://github.com/vutiendat3601/leetcode/tree/main/1544-make-the-string-great/) | Easy |
@@ -248,6 +249,7 @@ A repository which I store my LeetCode AC submissions.
 | [0203-remove-linked-list-elements](https://github.com/vutiendat3601/leetcode/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/vutiendat3601/leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 | [0394-decode-string](https://github.com/vutiendat3601/leetcode/tree/main/0394-decode-string/) | Medium |
+| [1106-parsing-a-boolean-expression](https://github.com/vutiendat3601/leetcode/tree/main/1106-parsing-a-boolean-expression/) | Hard |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -449,6 +451,7 @@ A repository which I store my LeetCode AC submissions.
 | [1021-remove-outermost-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/vutiendat3601/leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/vutiendat3601/leetcode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
+| [1106-parsing-a-boolean-expression](https://github.com/vutiendat3601/leetcode/tree/main/1106-parsing-a-boolean-expression/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vutiendat3601/leetcode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
