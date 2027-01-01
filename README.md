@@ -175,6 +175,7 @@ A repository which I store my LeetCode AC submissions.
 | [0146-lru-cache](https://github.com/vutiendat3601/leetcode/tree/main/0146-lru-cache/) | Medium |
 | [0217-contains-duplicate](https://github.com/vutiendat3601/leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/vutiendat3601/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0290-word-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0290-word-pattern/) | Easy |
 | [0299-bulls-and-cows](https://github.com/vutiendat3601/leetcode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0726-number-of-atoms](https://github.com/vutiendat3601/leetcode/tree/main/0726-number-of-atoms/) | Hard |
@@ -220,6 +221,7 @@ A repository which I store my LeetCode AC submissions.
 | [0224-basic-calculator](https://github.com/vutiendat3601/leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0227-basic-calculator-ii](https://github.com/vutiendat3601/leetcode/tree/main/0227-basic-calculator-ii/) | Medium |
 | [0242-valid-anagram](https://github.com/vutiendat3601/leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0290-word-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0290-word-pattern/) | Easy |
 | [0299-bulls-and-cows](https://github.com/vutiendat3601/leetcode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0394-decode-string](https://github.com/vutiendat3601/leetcode/tree/main/0394-decode-string/) | Medium |
 | [0402-remove-k-digits](https://github.com/vutiendat3601/leetcode/tree/main/0402-remove-k-digits/) | Medium |
