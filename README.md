@@ -275,6 +275,7 @@ A repository which I store my LeetCode AC submissions.
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vutiendat3601/leetcode/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/vutiendat3601/leetcode/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vutiendat3601/leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0278-first-bad-version](https://github.com/vutiendat3601/leetcode/tree/main/0278-first-bad-version/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/vutiendat3601/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0456-132-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0456-132-pattern/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
@@ -759,4 +760,8 @@ A repository which I store my LeetCode AC submissions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/vutiendat3601/leetcode/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
