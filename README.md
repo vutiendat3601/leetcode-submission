@@ -75,6 +75,7 @@ A repository which I store my LeetCode AC submissions.
 | [0739-daily-temperatures](https://github.com/vutiendat3601/leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0740-delete-and-earn](https://github.com/vutiendat3601/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/vutiendat3601/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/vutiendat3601/leetcode/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0877-stone-game](https://github.com/vutiendat3601/leetcode/tree/main/0877-stone-game/) | Medium |
@@ -353,6 +354,7 @@ A repository which I store my LeetCode AC submissions.
 | [0055-jump-game](https://github.com/vutiendat3601/leetcode/tree/main/0055-jump-game/) | Medium |
 | [0179-largest-number](https://github.com/vutiendat3601/leetcode/tree/main/0179-largest-number/) | Medium |
 | [0402-remove-k-digits](https://github.com/vutiendat3601/leetcode/tree/main/0402-remove-k-digits/) | Medium |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/vutiendat3601/leetcode/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vutiendat3601/leetcode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/vutiendat3601/leetcode/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/vutiendat3601/leetcode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
@@ -380,6 +382,7 @@ A repository which I store my LeetCode AC submissions.
 | [0242-valid-anagram](https://github.com/vutiendat3601/leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0726-number-of-atoms](https://github.com/vutiendat3601/leetcode/tree/main/0726-number-of-atoms/) | Hard |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/vutiendat3601/leetcode/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [1626-best-team-with-no-conflicts](https://github.com/vutiendat3601/leetcode/tree/main/1626-best-team-with-no-conflicts/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vutiendat3601/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -450,6 +453,7 @@ A repository which I store my LeetCode AC submissions.
 | [0503-next-greater-element-ii](https://github.com/vutiendat3601/leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0726-number-of-atoms](https://github.com/vutiendat3601/leetcode/tree/main/0726-number-of-atoms/) | Hard |
 | [0739-daily-temperatures](https://github.com/vutiendat3601/leetcode/tree/main/0739-daily-temperatures/) | Medium |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/vutiendat3601/leetcode/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0856-score-of-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/0856-score-of-parentheses/) | Medium |
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
@@ -516,6 +520,7 @@ A repository which I store my LeetCode AC submissions.
 | [0456-132-pattern](https://github.com/vutiendat3601/leetcode/tree/main/0456-132-pattern/) | Medium |
 | [0503-next-greater-element-ii](https://github.com/vutiendat3601/leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/vutiendat3601/leetcode/tree/main/0739-daily-temperatures/) | Medium |
+| [0768-max-chunks-to-make-sorted-ii](https://github.com/vutiendat3601/leetcode/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0901-online-stock-span](https://github.com/vutiendat3601/leetcode/tree/main/0901-online-stock-span/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/vutiendat3601/leetcode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
