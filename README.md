@@ -106,6 +106,7 @@ A repository which I store my LeetCode AC submissions.
 | [2089-find-target-indices-after-sorting-array](https://github.com/vutiendat3601/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vutiendat3601/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vutiendat3601/leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/vutiendat3601/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
 | [2751-robot-collisions](https://github.com/vutiendat3601/leetcode/tree/main/2751-robot-collisions/) | Hard |
 | [2784-check-if-array-is-good](https://github.com/vutiendat3601/leetcode/tree/main/2784-check-if-array-is-good/) | Easy |
@@ -199,6 +200,7 @@ A repository which I store my LeetCode AC submissions.
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/vutiendat3601/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/vutiendat3601/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [2784-check-if-array-is-good](https://github.com/vutiendat3601/leetcode/tree/main/2784-check-if-array-is-good/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vutiendat3601/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/vutiendat3601/leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
@@ -531,6 +533,7 @@ A repository which I store my LeetCode AC submissions.
 | [0078-subsets](https://github.com/vutiendat3601/leetcode/tree/main/0078-subsets/) | Medium |
 | [0089-gray-code](https://github.com/vutiendat3601/leetcode/tree/main/0089-gray-code/) | Medium |
 | [0090-subsets-ii](https://github.com/vutiendat3601/leetcode/tree/main/0090-subsets-ii/) | Medium |
+| [2206-divide-array-into-equal-pairs](https://github.com/vutiendat3601/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -690,6 +693,7 @@ A repository which I store my LeetCode AC submissions.
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+| [2206-divide-array-into-equal-pairs](https://github.com/vutiendat3601/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/vutiendat3601/leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vutiendat3601/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 ## Manacher
