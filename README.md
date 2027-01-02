@@ -82,6 +82,7 @@ A repository which I store my LeetCode AC submissions.
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/vutiendat3601/leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0877-stone-game](https://github.com/vutiendat3601/leetcode/tree/main/0877-stone-game/) | Medium |
+| [0896-monotonic-array](https://github.com/vutiendat3601/leetcode/tree/main/0896-monotonic-array/) | Easy |
 | [0907-sum-of-subarray-minimums](https://github.com/vutiendat3601/leetcode/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 | [0946-validate-stack-sequences](https://github.com/vutiendat3601/leetcode/tree/main/0946-validate-stack-sequences/) | Medium |
 | [0983-minimum-cost-for-tickets](https://github.com/vutiendat3601/leetcode/tree/main/0983-minimum-cost-for-tickets/) | Medium |
