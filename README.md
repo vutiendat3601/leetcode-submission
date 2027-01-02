@@ -92,6 +92,7 @@ A repository which I store my LeetCode AC submissions.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vutiendat3601/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1534-count-good-triplets](https://github.com/vutiendat3601/leetcode/tree/main/1534-count-good-triplets/) | Easy |
 | [1626-best-team-with-no-conflicts](https://github.com/vutiendat3601/leetcode/tree/main/1626-best-team-with-no-conflicts/) | Medium |
+| [1800-maximum-ascending-subarray-sum](https://github.com/vutiendat3601/leetcode/tree/main/1800-maximum-ascending-subarray-sum/) | Easy |
 | [1861-rotating-the-box](https://github.com/vutiendat3601/leetcode/tree/main/1861-rotating-the-box/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/vutiendat3601/leetcode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vutiendat3601/leetcode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
