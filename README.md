@@ -103,6 +103,7 @@ A repository which I store my LeetCode AC submissions.
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/vutiendat3601/leetcode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1800-maximum-ascending-subarray-sum](https://github.com/vutiendat3601/leetcode/tree/main/1800-maximum-ascending-subarray-sum/) | Easy |
 | [1861-rotating-the-box](https://github.com/vutiendat3601/leetcode/tree/main/1861-rotating-the-box/) | Medium |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/vutiendat3601/leetcode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vutiendat3601/leetcode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -427,6 +428,7 @@ A repository which I store my LeetCode AC submissions.
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
 | [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
 | [1626-best-team-with-no-conflicts](https://github.com/vutiendat3601/leetcode/tree/main/1626-best-team-with-no-conflicts/) | Medium |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vutiendat3601/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vutiendat3601/leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2751-robot-collisions](https://github.com/vutiendat3601/leetcode/tree/main/2751-robot-collisions/) | Hard |
@@ -837,4 +839,8 @@ A repository which I store my LeetCode AC submissions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1913-maximum-product-difference-between-two-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 <!---LeetCode Topics End-->
