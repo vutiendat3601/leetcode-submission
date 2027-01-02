@@ -87,6 +87,7 @@ A repository which I store my LeetCode AC submissions.
 | [0983-minimum-cost-for-tickets](https://github.com/vutiendat3601/leetcode/tree/main/0983-minimum-cost-for-tickets/) | Medium |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/vutiendat3601/leetcode/tree/main/1013-partition-array-into-three-parts-with-equal-sum/) | Easy |
 | [1035-uncrossed-lines](https://github.com/vutiendat3601/leetcode/tree/main/1035-uncrossed-lines/) | Medium |
+| [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
 | [1052-grumpy-bookstore-owner](https://github.com/vutiendat3601/leetcode/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1105-filling-bookcase-shelves](https://github.com/vutiendat3601/leetcode/tree/main/1105-filling-bookcase-shelves/) | Medium |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/vutiendat3601/leetcode/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
@@ -407,6 +408,7 @@ A repository which I store my LeetCode AC submissions.
 | [0726-number-of-atoms](https://github.com/vutiendat3601/leetcode/tree/main/0726-number-of-atoms/) | Hard |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/vutiendat3601/leetcode/tree/main/0768-max-chunks-to-make-sorted-ii/) | Hard |
 | [0853-car-fleet](https://github.com/vutiendat3601/leetcode/tree/main/0853-car-fleet/) | Medium |
+| [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
 | [1626-best-team-with-no-conflicts](https://github.com/vutiendat3601/leetcode/tree/main/1626-best-team-with-no-conflicts/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vutiendat3601/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vutiendat3601/leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -679,6 +681,7 @@ A repository which I store my LeetCode AC submissions.
 | ------- | ------- |
 | [0299-bulls-and-cows](https://github.com/vutiendat3601/leetcode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/vutiendat3601/leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
@@ -806,4 +809,8 @@ A repository which I store my LeetCode AC submissions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0706-design-hashmap](https://github.com/vutiendat3601/leetcode/tree/main/0706-design-hashmap/) | Easy |
+## Bubble Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
 <!---LeetCode Topics End-->
