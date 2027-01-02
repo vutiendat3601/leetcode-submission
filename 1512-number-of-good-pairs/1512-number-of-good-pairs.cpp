@@ -1,13 +1,13 @@
 class Solution {
 public:
     int numIdenticalPairs(vector<int>& nums) {
-        int n = nums.size(), ans = 0;
-        for (int i = 0; i < n; i++) {
-            for (int j = i + 1; j < n; j++) {
-                if (nums[i] == nums[j])
-                    ans++;
-            }
-        }
+        unordered_map<int, int> cnt;
+        for (auto& num : nums)
+            cnt[num]++;
+        int ans = 0;
+        for (auto [_k, v] : cnt)
+            if (v > 1)
+                ans += v * (v - 1) / 2;
         return ans;
     }
 };
