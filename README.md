@@ -74,6 +74,7 @@ A repository which I store my LeetCode AC submissions.
 | [0503-next-greater-element-ii](https://github.com/vutiendat3601/leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0518-coin-change-ii](https://github.com/vutiendat3601/leetcode/tree/main/0518-coin-change-ii/) | Medium |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/vutiendat3601/leetcode/tree/main/0673-number-of-longest-increasing-subsequence/) | Medium |
+| [0706-design-hashmap](https://github.com/vutiendat3601/leetcode/tree/main/0706-design-hashmap/) | Easy |
 | [0739-daily-temperatures](https://github.com/vutiendat3601/leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0740-delete-and-earn](https://github.com/vutiendat3601/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/vutiendat3601/leetcode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
@@ -185,6 +186,7 @@ A repository which I store my LeetCode AC submissions.
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0496-next-greater-element-i](https://github.com/vutiendat3601/leetcode/tree/main/0496-next-greater-element-i/) | Easy |
+| [0706-design-hashmap](https://github.com/vutiendat3601/leetcode/tree/main/0706-design-hashmap/) | Easy |
 | [0726-number-of-atoms](https://github.com/vutiendat3601/leetcode/tree/main/0726-number-of-atoms/) | Hard |
 | [0740-delete-and-earn](https://github.com/vutiendat3601/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
@@ -449,6 +451,7 @@ A repository which I store my LeetCode AC submissions.
 | [0146-lru-cache](https://github.com/vutiendat3601/leetcode/tree/main/0146-lru-cache/) | Medium |
 | [0203-remove-linked-list-elements](https://github.com/vutiendat3601/leetcode/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0206-reverse-linked-list](https://github.com/vutiendat3601/leetcode/tree/main/0206-reverse-linked-list/) | Easy |
+| [0706-design-hashmap](https://github.com/vutiendat3601/leetcode/tree/main/0706-design-hashmap/) | Easy |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/vutiendat3601/leetcode/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -649,6 +652,7 @@ A repository which I store my LeetCode AC submissions.
 | [0173-binary-search-tree-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0211-design-add-and-search-words-data-structure](https://github.com/vutiendat3601/leetcode/tree/main/0211-design-add-and-search-words-data-structure/) | Medium |
 | [0341-flatten-nested-list-iterator](https://github.com/vutiendat3601/leetcode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
+| [0706-design-hashmap](https://github.com/vutiendat3601/leetcode/tree/main/0706-design-hashmap/) | Easy |
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [0901-online-stock-span](https://github.com/vutiendat3601/leetcode/tree/main/0901-online-stock-span/) | Medium |
 ## Doubly-Linked List
@@ -798,4 +802,8 @@ A repository which I store my LeetCode AC submissions.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/vutiendat3601/leetcode/tree/main/0278-first-bad-version/) | Easy |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0706-design-hashmap](https://github.com/vutiendat3601/leetcode/tree/main/0706-design-hashmap/) | Easy |
 <!---LeetCode Topics End-->
