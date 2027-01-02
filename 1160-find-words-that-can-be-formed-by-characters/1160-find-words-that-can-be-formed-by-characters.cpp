@@ -8,14 +8,13 @@ public:
         for (auto& word : words) {
             bool ok = 1;
             unordered_map<char, int> cnt2;
-            for (auto& c : word)
+            for (auto& c : word) {
                 cnt2[c]++;
-            for (auto [k, v] : cnt2) {
-                if (cnt[k] < v) {
+                if (cnt[c] < cnt2[c]) {
                     ok = 0;
                     break;
                 }
-            }
+            };
             if (ok)
                 ans += word.size();
         }
