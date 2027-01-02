@@ -271,6 +271,7 @@ A repository which I store my LeetCode AC submissions.
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2211-count-collisions-on-a-road](https://github.com/vutiendat3601/leetcode/tree/main/2211-count-collisions-on-a-road/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2264-largest-3-same-digit-number-in-string](https://github.com/vutiendat3601/leetcode/tree/main/2264-largest-3-same-digit-number-in-string/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3120-count-the-number-of-special-characters-i](https://github.com/vutiendat3601/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/vutiendat3601/leetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
