@@ -91,6 +91,7 @@ A repository which I store my LeetCode AC submissions.
 | [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
 | [1052-grumpy-bookstore-owner](https://github.com/vutiendat3601/leetcode/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1105-filling-bookcase-shelves](https://github.com/vutiendat3601/leetcode/tree/main/1105-filling-bookcase-shelves/) | Medium |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/vutiendat3601/leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/vutiendat3601/leetcode/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
@@ -197,6 +198,7 @@ A repository which I store my LeetCode AC submissions.
 | [0726-number-of-atoms](https://github.com/vutiendat3601/leetcode/tree/main/0726-number-of-atoms/) | Hard |
 | [0740-delete-and-earn](https://github.com/vutiendat3601/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/vutiendat3601/leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -258,6 +260,7 @@ A repository which I store my LeetCode AC submissions.
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/vutiendat3601/leetcode/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1106-parsing-a-boolean-expression](https://github.com/vutiendat3601/leetcode/tree/main/1106-parsing-a-boolean-expression/) | Hard |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/vutiendat3601/leetcode/tree/main/1111-maximum-nesting-depth-of-two-valid-parentheses-strings/) | Medium |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/vutiendat3601/leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1544-make-the-string-great](https://github.com/vutiendat3601/leetcode/tree/main/1544-make-the-string-great/) | Easy |
@@ -693,6 +696,7 @@ A repository which I store my LeetCode AC submissions.
 | [0299-bulls-and-cows](https://github.com/vutiendat3601/leetcode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
+| [1160-find-words-that-can-be-formed-by-characters](https://github.com/vutiendat3601/leetcode/tree/main/1160-find-words-that-can-be-formed-by-characters/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
