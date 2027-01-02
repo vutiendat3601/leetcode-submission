@@ -96,6 +96,7 @@ A repository which I store my LeetCode AC submissions.
 | [1861-rotating-the-box](https://github.com/vutiendat3601/leetcode/tree/main/1861-rotating-the-box/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/vutiendat3601/leetcode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vutiendat3601/leetcode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/vutiendat3601/leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vutiendat3601/leetcode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/vutiendat3601/leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -185,6 +186,7 @@ A repository which I store my LeetCode AC submissions.
 | [0740-delete-and-earn](https://github.com/vutiendat3601/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [1796-second-largest-digit-in-a-string](https://github.com/vutiendat3601/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2784-check-if-array-is-good](https://github.com/vutiendat3601/leetcode/tree/main/2784-check-if-array-is-good/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vutiendat3601/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/vutiendat3601/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
@@ -242,6 +244,7 @@ A repository which I store my LeetCode AC submissions.
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1544-make-the-string-great](https://github.com/vutiendat3601/leetcode/tree/main/1544-make-the-string-great/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/vutiendat3601/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2211-count-collisions-on-a-road](https://github.com/vutiendat3601/leetcode/tree/main/2211-count-collisions-on-a-road/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/vutiendat3601/leetcode/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -664,6 +667,7 @@ A repository which I store my LeetCode AC submissions.
 | ------- | ------- |
 | [0299-bulls-and-cows](https://github.com/vutiendat3601/leetcode/tree/main/0299-bulls-and-cows/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/vutiendat3601/leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vutiendat3601/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 ## Manacher
