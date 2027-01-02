@@ -107,6 +107,7 @@ A repository which I store my LeetCode AC submissions.
 | [2865-beautiful-towers-i](https://github.com/vutiendat3601/leetcode/tree/main/2865-beautiful-towers-i/) | Medium |
 | [2866-beautiful-towers-ii](https://github.com/vutiendat3601/leetcode/tree/main/2866-beautiful-towers-ii/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vutiendat3601/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/vutiendat3601/leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/vutiendat3601/leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/vutiendat3601/leetcode/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/vutiendat3601/leetcode/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
@@ -191,6 +192,7 @@ A repository which I store my LeetCode AC submissions.
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2784-check-if-array-is-good](https://github.com/vutiendat3601/leetcode/tree/main/2784-check-if-array-is-good/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/vutiendat3601/leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/vutiendat3601/leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/vutiendat3601/leetcode/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/vutiendat3601/leetcode/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/vutiendat3601/leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
@@ -356,6 +358,7 @@ A repository which I store my LeetCode AC submissions.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vutiendat3601/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vutiendat3601/leetcode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2806-account-balance-after-rounded-purchase](https://github.com/vutiendat3601/leetcode/tree/main/2806-account-balance-after-rounded-purchase/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/vutiendat3601/leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/vutiendat3601/leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/vutiendat3601/leetcode/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/vutiendat3601/leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
@@ -528,6 +531,7 @@ A repository which I store my LeetCode AC submissions.
 | [0074-search-a-2d-matrix](https://github.com/vutiendat3601/leetcode/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0079-word-search](https://github.com/vutiendat3601/leetcode/tree/main/0079-word-search/) | Medium |
 | [1861-rotating-the-box](https://github.com/vutiendat3601/leetcode/tree/main/1861-rotating-the-box/) | Medium |
+| [2965-find-missing-and-repeated-values](https://github.com/vutiendat3601/leetcode/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
