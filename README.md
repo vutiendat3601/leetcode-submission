@@ -94,6 +94,7 @@ A repository which I store my LeetCode AC submissions.
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/vutiendat3601/leetcode/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vutiendat3601/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1534-count-good-triplets](https://github.com/vutiendat3601/leetcode/tree/main/1534-count-good-triplets/) | Easy |
 | [1626-best-team-with-no-conflicts](https://github.com/vutiendat3601/leetcode/tree/main/1626-best-team-with-no-conflicts/) | Medium |
@@ -198,6 +199,7 @@ A repository which I store my LeetCode AC submissions.
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/vutiendat3601/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/vutiendat3601/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
@@ -367,6 +369,7 @@ A repository which I store my LeetCode AC submissions.
 | [0877-stone-game](https://github.com/vutiendat3601/leetcode/tree/main/0877-stone-game/) | Medium |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/vutiendat3601/leetcode/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
 | [1401-circle-and-rectangle-overlapping](https://github.com/vutiendat3601/leetcode/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
+| [1512-number-of-good-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vutiendat3601/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/vutiendat3601/leetcode/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2806-account-balance-after-rounded-purchase](https://github.com/vutiendat3601/leetcode/tree/main/2806-account-balance-after-rounded-purchase/) | Easy |
@@ -692,6 +695,7 @@ A repository which I store my LeetCode AC submissions.
 | [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
+| [1512-number-of-good-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/vutiendat3601/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/vutiendat3601/leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
