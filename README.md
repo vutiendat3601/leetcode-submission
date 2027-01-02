@@ -99,6 +99,7 @@ A repository which I store my LeetCode AC submissions.
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vutiendat3601/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1534-count-good-triplets](https://github.com/vutiendat3601/leetcode/tree/main/1534-count-good-triplets/) | Easy |
 | [1626-best-team-with-no-conflicts](https://github.com/vutiendat3601/leetcode/tree/main/1626-best-team-with-no-conflicts/) | Medium |
+| [1684-count-the-number-of-consistent-strings](https://github.com/vutiendat3601/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/vutiendat3601/leetcode/tree/main/1752-check-if-array-is-sorted-and-rotated/) | Easy |
 | [1800-maximum-ascending-subarray-sum](https://github.com/vutiendat3601/leetcode/tree/main/1800-maximum-ascending-subarray-sum/) | Easy |
 | [1861-rotating-the-box](https://github.com/vutiendat3601/leetcode/tree/main/1861-rotating-the-box/) | Medium |
@@ -202,6 +203,7 @@ A repository which I store my LeetCode AC submissions.
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1684-count-the-number-of-consistent-strings](https://github.com/vutiendat3601/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/vutiendat3601/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/vutiendat3601/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
@@ -264,6 +266,7 @@ A repository which I store my LeetCode AC submissions.
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/vutiendat3601/leetcode/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1544-make-the-string-great](https://github.com/vutiendat3601/leetcode/tree/main/1544-make-the-string-great/) | Easy |
+| [1684-count-the-number-of-consistent-strings](https://github.com/vutiendat3601/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/vutiendat3601/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2211-count-collisions-on-a-road](https://github.com/vutiendat3601/leetcode/tree/main/2211-count-collisions-on-a-road/) | Medium |
@@ -539,6 +542,7 @@ A repository which I store my LeetCode AC submissions.
 | [0078-subsets](https://github.com/vutiendat3601/leetcode/tree/main/0078-subsets/) | Medium |
 | [0089-gray-code](https://github.com/vutiendat3601/leetcode/tree/main/0089-gray-code/) | Medium |
 | [0090-subsets-ii](https://github.com/vutiendat3601/leetcode/tree/main/0090-subsets-ii/) | Medium |
+| [1684-count-the-number-of-consistent-strings](https://github.com/vutiendat3601/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/vutiendat3601/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
@@ -700,6 +704,7 @@ A repository which I store my LeetCode AC submissions.
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/vutiendat3601/leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1684-count-the-number-of-consistent-strings](https://github.com/vutiendat3601/leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2206-divide-array-into-equal-pairs](https://github.com/vutiendat3601/leetcode/tree/main/2206-divide-array-into-equal-pairs/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/vutiendat3601/leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
