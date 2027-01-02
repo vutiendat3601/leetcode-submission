@@ -91,6 +91,7 @@ A repository which I store my LeetCode AC submissions.
 | [1052-grumpy-bookstore-owner](https://github.com/vutiendat3601/leetcode/tree/main/1052-grumpy-bookstore-owner/) | Medium |
 | [1105-filling-bookcase-shelves](https://github.com/vutiendat3601/leetcode/tree/main/1105-filling-bookcase-shelves/) | Medium |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/vutiendat3601/leetcode/tree/main/1252-cells-with-odd-values-in-a-matrix/) | Easy |
+| [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/vutiendat3601/leetcode/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/vutiendat3601/leetcode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1534-count-good-triplets](https://github.com/vutiendat3601/leetcode/tree/main/1534-count-good-triplets/) | Easy |
@@ -192,6 +193,7 @@ A repository which I store my LeetCode AC submissions.
 | [0740-delete-and-earn](https://github.com/vutiendat3601/leetcode/tree/main/0740-delete-and-earn/) | Medium |
 | [0895-maximum-frequency-stack](https://github.com/vutiendat3601/leetcode/tree/main/0895-maximum-frequency-stack/) | Hard |
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/vutiendat3601/leetcode/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2784-check-if-array-is-good](https://github.com/vutiendat3601/leetcode/tree/main/2784-check-if-array-is-good/) | Easy |
@@ -683,6 +685,7 @@ A repository which I store my LeetCode AC submissions.
 | [0347-top-k-frequent-elements](https://github.com/vutiendat3601/leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [1051-height-checker](https://github.com/vutiendat3601/leetcode/tree/main/1051-height-checker/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/vutiendat3601/leetcode/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1394-find-lucky-integer-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/vutiendat3601/leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3442-maximum-difference-between-even-and-odd-frequency-i](https://github.com/vutiendat3601/leetcode/tree/main/3442-maximum-difference-between-even-and-odd-frequency-i/) | Easy |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/vutiendat3601/leetcode/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
